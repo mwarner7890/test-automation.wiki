@@ -1,8 +1,3 @@
-# Notes
-A dedicated Windows automation PC is currently available, although it has not yet been configured.
-Once proven locally, the solution will be made portable and instructions provided to run on a local PC.  The solution will be delivered compiled so Python, etc is not needed.
-
-
 # Pre-conditions
 
 * Enable USB debugging on both devices under tests
