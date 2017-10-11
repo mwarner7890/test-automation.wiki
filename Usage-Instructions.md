@@ -1,3 +1,22 @@
+# Software requirements
+
+To run this software, you will need to install:
+
+* Microsoft Visual C++
+* Android Studio (installs adb, which is needed by the software)
+
+# Installation
+
+There are two main ways to run the software:
+* Download and extract the software's .zip file from GitHub: https://github.com/mwarner7890/test-automation/archive/master.zip (easier)
+* Clone via Git: git clone https://github.com/mwarner7890/test-automation.git (recommended)
+
+# Running the software
+
+Execute the program's executable named 'test_runner.exe', located in the 'dist\test_runner' directory.
+
+In the future, you will be able to double-click on this to launch a GUI. For the time being, however, you will have to launch the executable via the command line, providing arguments as listed below.
+
 # Pre-conditions
 
 * Enable USB debugging on both devices under tests
@@ -12,9 +31,8 @@
 * Ensure phones are in Sleep mode.
 
 * Open command prompt.
-(Currently the tool can only be accessed via the command line interface.  However, a basic GUI may be developed in the future as needed.)
 
-* Navigate to the relevant path
-* Type "python test_runner.py" to get help/usage instructions.
-* Type "python test_runner.py throughput_test 4g" to run the 4G throughput case (and so on)
+* Navigate to the 'dist\test_runner' directory in the software's files.
+* Type "test_runner.exe" to get help/usage instructions.
+* Type "test_runner.exe throughput_test 4g" to run the 4G throughput case (and so on)
 
