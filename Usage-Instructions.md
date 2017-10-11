@@ -19,11 +19,12 @@ In the future, you will be able to double-click on this to launch a GUI. For the
 
 # Pre-conditions
 
+* Ensure there is no internet connection on the PC prior to running the automation software
 * Enable USB debugging on both devices under tests
-* Unlock via Swipe must be enabled (i.e. no PIN or Pattern Lock).
-* Ensure that WiFi (if applicable), is configured to connect to a network but not enabled.
-* For Cellular Testing, ensure correct RAT is manually selected.
-* Clear all recent screens.
+* Unlock via Swipe must be enabled (i.e. no PIN or Pattern Lock)
+* Ensure that WiFi (if applicable), is configured to connect to a network but not enabled
+* For Cellular Testing, ensure correct RAT is manually selected
+* Clear all recent screens
 
 # Test Execution
 
