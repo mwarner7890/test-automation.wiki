@@ -1,5 +1,5 @@
 # Software requirements
-To run this software, you will need to install Microsoft Visual C++
+To run this software, you will need to install Microsoft Visual C++.
 
 # Installation
 There are two main ways to run the software:
@@ -25,11 +25,11 @@ C:\Users\Bob\Documents\test-automation\dist\test_runner.exe
 In the future, you will be able to double-click on this to launch a GUI. For the time being, however, you will have to launch the executable via the command line, providing arguments as listed below.
 
 # Pre-conditions
-* Ensure there is no internet connection on the test PC prior to running the automation software
-* Enable USB debugging on both DUTs, and ensure both devices are authorized with the test PC
-* Unlock via Swipe must be enabled (i.e. no PIN or Pattern Lock)
-* Ensure that WiFi on the DUTs (if applicable), is configured to connect to a network but not enabled
-* Clear all recent screens
+* Ensure there is no internet connection on the test PC prior to running the automation software.
+* Enable USB debugging on both DUTs, and ensure both devices are authorized with the test PC.
+* Unlock via Swipe must be enabled (i.e. no PIN or Pattern Lock).
+* Ensure that WiFi on the DUTs (if applicable), is configured to connect to a network but not enabled.
+* Clear all recent screens.
 
 # Command line arguments:
 To get help/usage instructions:
@@ -58,10 +58,10 @@ C:\...\test_runner.exe test_only test_file_commander_version
 ```
 
 # Test Execution
-* Connect devices to PC via USB cables.
-* Ensure phones are in Sleep mode.
+* Connect device(s) to PC via USB cables.
+* Ensure device(s) are in sleep mode.
 * Run the test(s) desired.
 
-# Collecting the results
-* The results will be stored in two formats: CSV and XLSX
+# Collecting the throughput test results
+* The results will be stored in two formats: CSV and XLSX.
 * These will be placed in the 'throughput-test\results' directory.
